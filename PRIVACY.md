@@ -1,6 +1,6 @@
 # Heft privacy policy
 
-Effective October 14, 2026. Developer: Jeremy Lien.
+Effective October 14, 2026. Updated December 21, 2026. Developer: Jeremy Lien.
 
 ## Your photo library
 
@@ -14,11 +14,11 @@ Heft stores a local size cache, display preferences and an optional security-sco
 
 Exported originals may include their existing metadata, including location. Converted copies retain their original creation date, location and favorite status. The destination you choose may be an external drive or a cloud file provider; anyone you share those files with, and the provider you select, may have access to them.
 
-Scanning does not request iCloud downloads. Export or conversion can request an original from Apple Photos/iCloud when you explicitly choose that operation, under your Apple account's settings. Heft does not receive your Apple ID credentials.
+Scanning does not request iCloud downloads. When you open a preview, export an original or convert an image, Photos can download it from iCloud under your Apple account’s settings. Heft does not receive your Apple ID credentials.
 
 ## Deletion and TestFlight
 
-Heft asks Photos to delete only the items you choose and confirm. Its export-and-delete flow first verifies exported resource sizes. Failed or cancelled exports keep the originals. The operating system manages Photos deletion and Recently Deleted; review your backups before deleting important media.
+Heft asks Photos to delete only the items you choose and confirm. The export-and-delete option checks copies first. If an item cannot be verified, its original is not eligible for deletion. With iCloud Photos, deletion can sync to other devices. The operating system manages Photos deletion and Recently Deleted; review your backups before deleting important media.
 
 Apple operates TestFlight and can provide the developer with crash reports, usage information and feedback under its terms and privacy policy. Feedback or screenshots you submit may contain information you include. Avoid sharing private photos or filenames in feedback unless you intend to.
 
